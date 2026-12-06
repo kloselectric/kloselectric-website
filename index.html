@@ -8,20 +8,22 @@
 <meta name="description" content="Licensed C-10 electrician in Encinitas, serving North County San Diego. Panel upgrades, EV chargers and repairs. Free quotes: (619) 752-4567.">
 <link rel="canonical" href="https://www.kloselectric.com/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0c0c0c">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Electrician in Encinitas, CA | Klos Electric">
 <meta property="og:description" content="Licensed C-10 electrician in Encinitas, serving North County San Diego. Panel upgrades, EV chargers and repairs. Free quotes: (619) 752-4567.">
 <meta property="og:url" content="https://www.kloselectric.com/">
 <meta property="og:image" content="https://www.kloselectric.com/van_side.jpg">
-<script type="application/ld+json">
-{
+<link rel="preload" href="/fonts/antonio-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+<script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": "Electrician",
  "@id": "https://www.kloselectric.com/#business",
  "name": "Klos Electric",
  "url": "https://www.kloselectric.com/",
  "telephone": "+1-619-752-4567",
- "image": "https://www.kloselectric.com/van_side.jpg",
+ "image": "https://www.kloselectric.com/img/hero-panel-and-charger.jpg",
  "logo": "https://www.kloselectric.com/logo.jpeg",
  "description": "Licensed C-10 electrical contractor based in Encinitas, serving North County San Diego and the city of San Diego.",
  "founder": {
@@ -118,6 +120,13 @@
    "@type": "Offer",
    "itemOffered": {
     "@type": "Service",
+    "name": "Lighting installation"
+   }
+  },
+  {
+   "@type": "Offer",
+   "itemOffered": {
+    "@type": "Service",
     "name": "Residential electrical"
    }
   },
@@ -158,267 +167,56 @@
  "sameAs": [
   "https://www.instagram.com/kloselectric/"
  ]
-}
-</script>
-<script src="https://cdn.tailwindcss.com"></script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-<style>
-.hero-bg { background: linear-gradient(rgba(0,0,0,0.72), rgba(0,0,0,0.72)), url('https://picsum.photos/id/1015/2000/1200'); background-size: cover; background-position: center; }
-.gallery-img { transition: transform 0.3s ease; border-radius: 16px; cursor: pointer; height: 220px; object-fit: cover; width: 100%; }
-.gallery-img:hover { transform: scale(1.08); }
-#lightbox { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); z-index: 1000; align-items: center; justify-content: center; }
-#lightbox img { max-width: 85%; max-height: 85%; border-radius: 12px; }
-.lightbox-arrow { position: absolute; top: 50%; font-size: 3.5rem; color: white; cursor: pointer; padding: 15px; transition: 0.2s; }
-.lightbox-arrow:hover { color: #fbbf24; transform: scale(1.2); }
-.left { left: 30px; }
-.right { right: 30px; }
-#reviews-track { display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
-#reviews-track::-webkit-scrollbar { display: none; }
-.rev-card { flex: 0 0 100%; scroll-snap-align: start; }
-@media (min-width: 768px) { .rev-card { flex-basis: calc((100% - 48px) / 3); } }
-section { scroll-margin-top: 110px; }
-@media (min-width: 768px) { section { scroll-margin-top: 170px; } }
-</style>
-<!-- Google Analytics -->
+}</script>
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-E5FSLBH749"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-E5FSLBH749', { allow_google_signals: false, allow_ad_personalization_signals: false });
-document.addEventListener('click', function (e) {
-  var a = e.target.closest && e.target.closest('a[href^="tel:"]');
-  if (a) gtag('event', 'phone_tap', { page_path: location.pathname });
-});
-document.addEventListener('submit', function () { gtag('event', 'contact_form_sent'); });
-</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-E5FSLBH749',{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
 </head>
-<body class="bg-gray-50 font-sans">
-
-<!-- Navbar -->
-<nav class="bg-white shadow-md sticky top-0 z-50">
-<div class="max-w-7xl mx-auto px-6 py-3 flex justify-between items-center">
-<div class="flex items-center gap-3">
-<img src="logo.jpeg" alt="Klos Electric logo" class="h-20 md:h-40 w-auto rounded-2xl">
-</div>
-<div class="hidden md:flex gap-8 text-lg">
-<a href="#services" class="hover:text-yellow-500 transition">Services</a>
-<a href="#projects" class="hover:text-yellow-500 transition">Recent Projects</a>
-<a href="#reviews" class="hover:text-yellow-500 transition">Reviews</a>
-<a href="#about" class="hover:text-yellow-500 transition">About</a>
-<a href="#contact" class="hover:text-yellow-500 transition">Contact</a>
-</div>
-<a href="tel:6197524567" class="bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-3 rounded-xl font-semibold flex items-center gap-2 whitespace-nowrap transition">
-<i class="fas fa-phone"></i> (619) 752-4567
-</a>
-</div>
-</nav>
-
-<!-- Hero -->
-<section class="hero-bg text-white py-20">
-<div class="max-w-7xl mx-auto px-6 flex flex-col items-center text-center">
-<!-- Van logo featured large -->
-<img src="van_side.jpg" alt="Klos Electric, Encinitas, CA, 619-752-4567, Lic. 1148653" class="w-full max-w-3xl rounded-2xl shadow-2xl mb-10">
-<h1 class="text-3xl md:text-5xl font-bold mb-6">Electrician in Encinitas, serving North County San Diego</h1>
-<p class="text-xl md:text-2xl mb-10 max-w-2xl mx-auto text-gray-200">C-10 License #1148653 • Residential • Commercial • EV Chargers • Panel Upgrades</p>
-<div class="flex flex-col sm:flex-row gap-6 justify-center">
-<a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-white px-10 py-4 rounded-2xl text-xl font-semibold transition">Get a Free Quote</a>
-<a href="tel:6197524567" class="border-2 border-white hover:bg-white/10 px-10 py-4 rounded-2xl text-xl font-semibold transition">Call Now</a>
-</div>
-</div>
-</section>
-
-<!-- Services -->
-<section id="services" class="py-20 bg-white">
-<div class="max-w-7xl mx-auto px-6">
-<h2 class="text-4xl font-bold text-center mb-12">Our Services</h2>
-<div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-<div onclick="showResidentialPhotos()" class="bg-gray-50 p-8 rounded-3xl hover:shadow-xl transition cursor-pointer">
-<i class="fas fa-home text-4xl text-yellow-500 mb-6"></i>
-<h3 class="text-2xl font-semibold mb-3">Residential Electrical</h3>
-<p class="text-gray-600">Lighting, outlets, rewiring, smart home setups, and more.</p>
-<p class="text-xs text-yellow-600 mt-4 font-medium">Click to view projects →</p>
-</div>
-<div onclick="showEVPhotos()" class="bg-gray-50 p-8 rounded-3xl hover:shadow-xl transition cursor-pointer">
-<i class="fas fa-car text-4xl text-yellow-500 mb-6"></i>
-<h3 class="text-2xl font-semibold mb-3">EV Charger Installation</h3>
-<p class="text-gray-600">Level 2 chargers for homes and businesses.</p>
-<p class="text-xs text-yellow-600 mt-4 font-medium">Click to view projects →</p>
-<a href="/ev-charger-installation" onclick="event.stopPropagation()" class="inline-block mt-3 font-semibold underline">More about EV charger installation</a>
-</div>
-<div class="bg-gray-50 p-8 rounded-3xl hover:shadow-xl transition">
-<i class="fas fa-building text-4xl text-yellow-500 mb-6"></i>
-<h3 class="text-2xl font-semibold mb-3">Commercial Electrical</h3>
-<p class="text-gray-600">Office, retail, and industrial electrical systems.</p>
-</div>
-<div class="bg-gray-50 p-8 rounded-3xl hover:shadow-xl transition">
-<i class="fas fa-bolt text-4xl text-yellow-500 mb-6"></i>
-<h3 class="text-2xl font-semibold mb-3">Panel Upgrades</h3>
-<p class="text-gray-600">200-amp upgrades, subpanels, and safety improvements.</p>
-<a href="/panel-upgrades" class="inline-block mt-3 font-semibold underline">More about panel upgrades</a>
-</div>
-<div class="bg-gray-50 p-8 rounded-3xl hover:shadow-xl transition">
-<i class="fas fa-tools text-4xl text-yellow-500 mb-6"></i>
-<h3 class="text-2xl font-semibold mb-3">And Much More</h3>
-<p class="text-gray-600">Generators, troubleshooting &amp; repairs.</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Recent Projects -->
-<section id="projects" class="py-20 bg-white">
-<div class="max-w-7xl mx-auto px-6">
-<h2 class="text-4xl font-bold text-center mb-12">Recent Projects</h2>
-<div class="grid grid-cols-2 md:grid-cols-4 gap-4" id="recent-projects-grid">
-<img src="IMG_5135.jpg" loading="lazy" onclick="showRecentProject(this)" alt="Recessed lighting in a white kitchen with a range hood" class="gallery-img shadow-md">
-<img src="solar-project/IMG_5706.jpg" loading="lazy" onclick="showRecentProject(this)" alt="Open electrical panel showing breakers and wiring" class="gallery-img shadow-md">
-<img src="IMG_4983.jpg" loading="lazy" onclick="showRecentProject(this)" alt="Tesla wall charger with coiled cable" class="gallery-img shadow-md">
-<img src="IMG_5284.jpg" loading="lazy" onclick="showRecentProject(this)" alt="Recessed accent light above a fireplace and built-in shelves" class="gallery-img shadow-md">
-</div>
-</div>
-</section>
-
-<!-- Lightbox -->
-<div id="lightbox" onclick="hideImage()">
-<span class="lightbox-arrow left" onclick="prevImage(event)">‹</span>
-<img id="lightbox-img" alt="Klos Electric project photo">
-<span class="lightbox-arrow right" onclick="nextImage(event)">›</span>
-</div>
-
-<!-- Google Reviews -->
-<section id="reviews" class="py-20 bg-gray-100">
-<div class="max-w-7xl mx-auto px-6">
-<h2 class="text-4xl font-bold text-center mb-4 flex items-center justify-center gap-3">
-<img src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png" alt="Google" class="h-10 w-auto">
-<span>Reviews</span>
-</h2>
-<p class="text-center text-gray-600 mb-8">5.0 stars from 31 Google reviews as of December 2026</p>
-<div class="flex justify-center mb-10">
-<a href="https://www.google.com/search?q=Klos+Electric+Encinitas+Electricians" target="_blank" rel="noopener"
-class="inline-flex items-center gap-3 bg-white border border-gray-300 hover:border-yellow-500 px-8 py-4 rounded-2xl font-semibold text-lg transition">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="32" height="32"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>
-Read All Google Reviews
-</a>
-</div>
-<div id="reviews-track" tabindex="0" aria-label="Customer reviews">
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"I met Jon through a friend's referral. He showed up on time, was very professional and walked me through exactly what needed to be done. His pricing was fair and the work was excellent. I would highly recommend Jon for any residential or commercial work."</p><p class="font-semibold">- Steve Fletcher</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Klos Electric did a fantastic job on our lighting upgrade. Jon was professional, thorough, and cleaned up after himself. The lights look incredible and the whole job was done ahead of schedule. We would recommend this company with no reservations."</p><p class="font-semibold">- Tia Kelly</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"John is really good at what he does. He came out quickly and figured out the issue fast. The repair was done correctly the first time. I highly recommend them and will be using them in the future for all my electrical needs."</p><p class="font-semibold">- Jenny Noon</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"John is the man! I have had him work on projects for my clients, every single time the work has been stellar and completed on time. Not only is the work great but the feedback from my clients is always excellent as well. Would highly recommend."</p><p class="font-semibold">- Spencer Conley</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"11/10 would recommend Klos Electric, service with a smile. He fixed my fan and light quickly. Super knowledgable and great at answering questions. Killer rates too. I will definitely be using him again."</p><p class="font-semibold">- Tyler Salvato</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Jon is a great guy and does great work. I hope to do more business with him in the future."</p><p class="font-semibold">- Robert Baldwin</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Klos Electric does great work! He's efficient with high attention to detail. Definitely recommend him for your electrical needs!"</p><p class="font-semibold">- Heidi Hausheer</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"This guy has great prices and knows his stuff."</p><p class="font-semibold">- Brendan Schuster</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"I highly recommend Jon for all your electrical needs. He is knowledgeable, experienced, punctual, communicative, efficient and does great work. He also will not overcharge you. He has completed several challenging projects at our house without hesitation and with stellar results. Everyone needs a great electrician. No need to look further."</p><p class="font-semibold">- Pierre Aoukar</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"AMAZING knowledge and expertise while friendly and honest. The perfect combination for quality honest work!!"</p><p class="font-semibold">- Sheila Vonderschmitt</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Klos Electric did outstanding work at my home. They replaced standard switches with Wi-Fi/Dimmable switches all throughout my home. Excellent job highly recommended."</p><p class="font-semibold">- Travis Tompkins</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Jon is a very experienced reliable electrician. He's very dependable, very timely and trustworthy and does everything he can to please his clients. Fairly priced and has good suggestions for overall maintenance. Very impressed with my first visit today. Will definitely use him again and recommend him highly."</p><p class="font-semibold">- Gina Considine</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Excellent service, always punctual with appointments, and very trustworthy."</p><p class="font-semibold">- Monica Sbg</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Klos Electric did an outstanding installation at my residence. He is knowledgeable in all phases of electrical work from new construction to remodel. Extremely neat and organized and you will definitely be happy with his work. Great for art lighting!"</p><p class="font-semibold">- John Case</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Great knowledge of what he does and will work with your schedule."</p><p class="font-semibold">- John Paul Toledo</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Jon at Klos Electric helped fixing a couple of things at my house and adding lights to my deck. He also suggested installing a pendant light in my room to help brighten it up — such a brilliant idea! Jon was very professional, nice, knowledgeable, fast, and did flawless work. Reliable business, highly recommend!"</p><p class="font-semibold">- Carol Bodziak</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Great service! They answered on time and quickly fixed the issue with my electrical breaker panel. Professional, efficient, and easy to work with. I highly recommend them."</p><p class="font-semibold">- Doris Yomaira Duarte Arevalo</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Klos Electric is the best! Jon was on time and kind. He was efficient and even taught me a thing or two about installing light fixtures. He has a great service rate and an even better personality! I would love to use this company again! 10/10 rating in my book!"</p><p class="font-semibold">- Wendy Magid</p></div>
-<div class="rev-card bg-white p-8 rounded-3xl shadow-sm"><div class="text-yellow-500 text-2xl mb-4" aria-label="5 stars">★★★★★</div><p class="italic text-gray-700 mb-6">"Jon at Klos Electric was awesome to work with. He was upfront, reliable, and took pride in his work. It's clear he's focused on building a trustworthy company, and it shows in the quality of service. Would absolutely recommend."</p><p class="font-semibold">- Ahmed Atroon</p></div>
-</div>
-<div class="flex items-center justify-center gap-4 mt-8">
-<button onclick="revMove(-1)" aria-label="Previous reviews" class="w-10 h-10 rounded-full border border-gray-300 bg-white hover:border-yellow-500 hover:text-yellow-500 text-2xl flex items-center justify-center transition">‹</button>
-<button onclick="revMove(1)" aria-label="Next reviews" class="w-10 h-10 rounded-full border border-gray-300 bg-white hover:border-yellow-500 hover:text-yellow-500 text-2xl flex items-center justify-center transition">›</button>
-</div>
-</div>
-</section>
-
-<!-- About -->
-<section id="about" class="py-20 bg-gray-900 text-white">
-<div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
-<div>
-<img src="Jon.JPG" loading="lazy" alt="Jon Klos, owner of Klos Electric" class="rounded-3xl shadow-2xl w-full">
-</div>
-<div>
-<h2 class="text-4xl font-bold mb-6">Meet Jon</h2>
-<p class="text-lg text-gray-300 mb-6">Owner &amp; Lead Electrician</p>
-<p class="text-lg text-gray-300 mb-6">Klos Electric is a fully licensed C-10 electrical contractor (CA License #1148653) based in Encinitas, serving all of North County San Diego and the city of San Diego.</p>
-<p class="text-lg text-gray-300 mb-6">Where we work: Encinitas, Cardiff-by-the-Sea, Leucadia, Olivenhain, Solana Beach, Del Mar, Rancho Santa Fe, Carlsbad, Oceanside, Vista, San Marcos, Escondido and San Diego.</p>
-<div class="bg-gray-800 p-8 rounded-3xl">
-<p class="italic text-xl">"Reliable service you can trust for all your electrical needs."</p>
-<p class="mt-6 font-semibold">- Jon, Owner</p>
-</div>
-</div>
-</div>
-</section>
-
-<!-- Contact -->
-<section id="contact" class="py-20 bg-white">
-<div class="max-w-4xl mx-auto px-6">
-<h2 class="text-4xl font-bold text-center mb-8">Get In Touch</h2>
-<p class="text-center text-xl mb-10">Call or text (619) 752-4567 or fill out the form below</p>
-<p class="text-center text-gray-600 -mt-6 mb-10">Hours: Monday to Friday, 7 AM to 5 PM</p>
-<form action="https://formspree.io/f/xlgkzkqj" method="POST" class="grid md:grid-cols-2 gap-6">
-<input type="text" name="name" placeholder="Your Name" aria-label="Your name" autocomplete="name" required class="border border-gray-300 p-4 rounded-xl focus:outline-none focus:border-yellow-500">
-<input type="email" name="email" placeholder="Your Email" aria-label="Your email" autocomplete="email" required class="border border-gray-300 p-4 rounded-xl focus:outline-none focus:border-yellow-500">
-<input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone number" autocomplete="tel" class="border border-gray-300 p-4 rounded-xl focus:outline-none focus:border-yellow-500">
-<input type="text" name="subject" placeholder="Subject (e.g. Panel Upgrade)" aria-label="Subject" class="border border-gray-300 p-4 rounded-xl focus:outline-none focus:border-yellow-500">
-<textarea name="message" rows="6" placeholder="Tell us about your project..." aria-label="Tell us about your project" required class="md:col-span-2 border border-gray-300 p-4 rounded-xl focus:outline-none focus:border-yellow-500"></textarea>
-<button type="submit" class="md:col-span-2 bg-yellow-500 hover:bg-yellow-600 text-white py-4 rounded-2xl font-semibold text-lg transition">
-Send Message
-</button>
-</form>
-<div class="flex flex-col md:flex-row items-center justify-center gap-8 mt-12">
-<a href="tel:6197524567" class="text-3xl font-bold text-yellow-500 hover:text-yellow-600">📞 (619) 752-4567</a>
-<a href="https://www.instagram.com/kloselectric/" target="_blank" rel="noopener" class="flex items-center gap-3 text-3xl font-bold text-black hover:text-gray-700 transition">
-<i class="fab fa-instagram"></i>
-<span>@kloselectric</span>
-</a>
-</div>
-</div>
-</section>
-
-<footer class="bg-gray-900 text-white py-8 px-6 text-center">
-<p class="mb-2">Klos Electric • Encinitas, CA • (619) 752-4567 • Monday to Friday, 7 AM to 5 PM • C-10 License #1148653</p>
-<p class="mb-2"><a class="underline" href="/panel-upgrades">Panel upgrades</a> • <a class="underline" href="/ev-charger-installation">EV charger installation</a> • <a class="underline" href="/privacy">Privacy</a></p>
-<p>© 2026 Klos Electric • All Rights Reserved</p>
-</footer>
-
-<script>
-function revMove(dir) {
-const t = document.getElementById('reviews-track');
-t.scrollBy({ left: dir * (t.clientWidth + 24), behavior: 'smooth' });
-}
-
-let currentPhotos = [];
-let currentIndex = 0;
-
-function openPhotos(list, start) {
-currentPhotos = list;
-currentIndex = Math.max(0, start);
-document.getElementById('lightbox-img').src = currentPhotos[currentIndex];
-document.getElementById('lightbox').style.display = 'flex';
-document.querySelectorAll('.lightbox-arrow').forEach(a => { a.style.display = currentPhotos.length > 1 ? 'block' : 'none'; });
-}
-function showRecentProject(img) {
-const list = Array.from(document.querySelectorAll('#recent-projects-grid img')).map(i => i.src);
-openPhotos(list, list.indexOf(img.src));
-}
-function showResidentialPhotos() {
-openPhotos(["IMG_5135.jpg", "IMG_5167.jpg", "IMG_5280.jpg", "IMG_5281.jpg", "IMG_5283.jpg", "IMG_5284.jpg"], 0);
-}
-function showEVPhotos() { openPhotos(["IMG_4983.jpg"], 0); }
-function stepImage(e, d) {
-if (e) e.stopImmediatePropagation();
-currentIndex = (currentIndex + d + currentPhotos.length) % currentPhotos.length;
-document.getElementById('lightbox-img').src = currentPhotos[currentIndex];
-}
-function prevImage(e) { stepImage(e, -1); }
-function nextImage(e) { stepImage(e, 1); }
-function hideImage() { document.getElementById('lightbox').style.display = 'none'; }
-document.addEventListener('keydown', function(e) {
-if (document.getElementById('lightbox').style.display === 'flex') {
-if (e.key === "Escape") hideImage();
-else if (e.key === "ArrowLeft") prevImage();
-else if (e.key === "ArrowRight") nextImage();
-}
-});
-</script>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="hd"><div class="in"><a class="brand" href="/"><img src="/img/k.jpg" width="165" height="200" alt="">Klos Electric</a><nav aria-label="Main"><a href="/panel-upgrades">Panels</a><a href="/ev-charger-installation">EV chargers</a><a href="/lighting">Lighting</a><a href="/work">Our work</a><a href="/#reviews">Reviews</a></nav><a class="btn y" href="tel:6197524567">(619) 752-4567</a></div></header>
+<main id="main">
+<section class="hero"><div class="in">
+<div><h1>Electrician in Encinitas, serving North County San Diego</h1>
+<p>I'm Jon Klos. I upgrade panels, install EV chargers, hang lights and track down what isn't working, for homes and businesses.</p>
+<div class="btns"><a class="btn y" href="tel:6197524567">Call (619) 752-4567</a><a class="btn o" href="#contact">Get a free quote</a></div>
+<ul class="facts"><li><b>5.0 stars</b> from 31 Google reviews</li><li><b>Licensed</b> C-10 contractor, #1148653</li><li><b>Open</b> Monday to Friday, 7 AM to 5 PM</li></ul></div>
+<div class="spot"><img src="/img/hero-panel-and-charger.jpg" width="819" height="780" alt="Green house with an electrical panel on the left and a Tesla wall charger on the right, joined by metal conduit" fetchpriority=high>
+<a class="pin p1" href="/panel-upgrades"><span>Panel upgrades</span></a><a class="pin p2" href="/ev-charger-installation"><span>EV chargers</span></a></div>
+</div></section>
+<section class="sec" id="services"><div class="in"><div class="top"><h2>What I do</h2></div>
+<div class="two"><a class="card" href="/panel-upgrades"><img src="/img/panel-breaker-box.jpg" width="900" height="1200" alt="Open outdoor electrical enclosure with breakers and neatly routed wires" loading=lazy><div><h3>Panel upgrades</h3><p>200-amp upgrades, subpanels and new circuits. I pull the permit.</p><b>See panel work</b></div></a>
+<a class="card" href="/ev-charger-installation"><img src="/img/ev-two-tesla-chargers.jpg" width="819" height="1092" alt="Two Tesla wall chargers below a Tesla Gateway and an Eaton disconnect" loading=lazy><div><h3>EV chargers</h3><p>Level 2 chargers for homes and businesses, from Tesla to Enphase.</p><b>See charger installs</b></div></a>
+<a class="card" href="/lighting"><img src="/img/light-woven-pendant.jpg" width="900" height="1200" alt="Woven pendant light casting a pattern on the ceiling" loading=lazy><div><h3>Lighting</h3><p>Recessed, pendant, art and outdoor lighting, plus fans and dimmers.</p><b>See lighting work</b></div></a></div>
+<div class="also"><div><h3>Repairs</h3><p>Troubleshooting, outlets, switches and rewiring.</p></div><div><h3>Commercial</h3><p>Office, retail and industrial electrical systems.</p></div><div><h3>Generators and smart home</h3><p>Backup power, smart switches and controls.</p></div></div>
+</div></section>
+<section class="sec dark" id="projects"><div class="in"><div class="top"><h2>Recent work</h2><a class="more" href="/work">See all photos</a></div>
+<div class="grid">
+<button class="ph" type="button" data-t="ev"><img src="/img/ev-tesla-green-house.jpg" width="819" height="1092" alt="Tesla wall charger on a green house with metal conduit running to the electrical panel" loading=lazy><span>Tesla Wall Connector fed from the main panel</span></button>
+<button class="ph" type="button" data-t="panel"><img src="/img/panel-indoor.jpg" width="819" height="1092" alt="Grey indoor breaker panel with the door open beside a straight run of metal conduit" loading=lazy><span>Indoor panel with new conduit</span></button>
+<button class="ph" type="button" data-t="light"><img src="/img/light-kitchen.jpg" width="900" height="1200" alt="White kitchen with recessed lighting and a lit range hood" loading=lazy><span>Kitchen lighting</span></button>
+<button class="ph" type="button" data-t="ev"><img src="/img/ev-enphase-charger.jpg" width="819" height="1092" alt="Enphase EV charger and holster on a garage wall with metal conduit" loading=lazy><span>Enphase charger in a garage</span></button>
+<button class="ph" type="button" data-t="light"><img src="/img/light-bathroom-mirror.jpg" width="600" height="800" alt="Bathroom mirror with a bright LED border" loading=lazy><span>Lighted bathroom mirror</span></button>
+<button class="ph" type="button" data-t="panel"><img src="/img/panel-50-amp-disconnect.jpg" width="819" height="1092" alt="Outdoor electrical disconnect with a 50-amp GFCI breaker" loading=lazy><span>50-amp outdoor GFCI disconnect</span></button>
+<button class="ph" type="button" data-t="light"><img src="/img/light-art.jpg" width="900" height="1200" alt="Recessed accent light aimed at an abstract painting" loading=lazy><span>Art lighting</span></button>
+<button class="ph" type="button" data-t="ev"><img src="/img/ev-tesla-closeup.jpg" width="900" height="1200" alt="Close-up of a Tesla wall charger with its cable coiled" loading=lazy><span>Tesla Wall Connector</span></button>
+</div></div></section>
+<section class="sec fog" id="reviews"><div class="in"><div class="top"><h2>5.0 stars from 31 Google reviews</h2><a class="more" href="https://www.google.com/search?q=Klos+Electric+Encinitas+Electricians" target="_blank" rel="noopener">Read them on Google</a></div>
+<div class="rv"><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>I highly recommend Jon for all your electrical needs. He is knowledgeable, experienced, punctual, communicative, efficient and does great work. He also will not overcharge you. He has completed several challenging projects at our house without hesitation and with stellar results. Everyone needs a great electrician. No need to look further.</p><footer>Pierre Aoukar</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Great service! They answered on time and quickly fixed the issue with my electrical breaker panel. Professional, efficient, and easy to work with. I highly recommend them.</p><footer>Doris Yomaira Duarte Arevalo</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Klos Electric did a fantastic job on our lighting upgrade. Jon was professional, thorough, and cleaned up after himself. The lights look incredible and the whole job was done ahead of schedule. We would recommend this company with no reservations.</p><footer>Tia Kelly</footer></blockquote></div>
+<details class="all"><summary class="btn o">Show 16 more reviews</summary><div class="cols"><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>I met Jon through a friend's referral. He showed up on time, was very professional and walked me through exactly what needed to be done. His pricing was fair and the work was excellent. I would highly recommend Jon for any residential or commercial work.</p><footer>Steve Fletcher</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>John is really good at what he does. He came out quickly and figured out the issue fast. The repair was done correctly the first time. I highly recommend them and will be using them in the future for all my electrical needs.</p><footer>Jenny Noon</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>John is the man! I have had him work on projects for my clients, every single time the work has been stellar and completed on time. Not only is the work great but the feedback from my clients is always excellent as well. Would highly recommend.</p><footer>Spencer Conley</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>11/10 would recommend Klos Electric, service with a smile. He fixed my fan and light quickly. Super knowledgable and great at answering questions. Killer rates too. I will definitely be using him again.</p><footer>Tyler Salvato</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Jon is a great guy and does great work. I hope to do more business with him in the future.</p><footer>Robert Baldwin</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Klos Electric does great work! He's efficient with high attention to detail. Definitely recommend him for your electrical needs!</p><footer>Heidi Hausheer</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>This guy has great prices and knows his stuff.</p><footer>Brendan Schuster</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>AMAZING knowledge and expertise while friendly and honest. The perfect combination for quality honest work!!</p><footer>Sheila Vonderschmitt</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Klos Electric did outstanding work at my home. They replaced standard switches with Wi-Fi/Dimmable switches all throughout my home. Excellent job highly recommended.</p><footer>Travis Tompkins</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Jon is a very experienced reliable electrician. He's very dependable, very timely and trustworthy and does everything he can to please his clients. Fairly priced and has good suggestions for overall maintenance. Very impressed with my first visit today. Will definitely use him again and recommend him highly.</p><footer>Gina Considine</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Excellent service, always punctual with appointments, and very trustworthy.</p><footer>Monica Sbg</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Klos Electric did an outstanding installation at my residence. He is knowledgeable in all phases of electrical work from new construction to remodel. Extremely neat and organized and you will definitely be happy with his work. Great for art lighting!</p><footer>John Case</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Great knowledge of what he does and will work with your schedule.</p><footer>John Paul Toledo</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Jon at Klos Electric helped fixing a couple of things at my house and adding lights to my deck. He also suggested installing a pendant light in my room to help brighten it up — such a brilliant idea! Jon was very professional, nice, knowledgeable, fast, and did flawless work. Reliable business, highly recommend!</p><footer>Carol Bodziak</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Klos Electric is the best! Jon was on time and kind. He was efficient and even taught me a thing or two about installing light fixtures. He has a great service rate and an even better personality! I would love to use this company again! 10/10 rating in my book!</p><footer>Wendy Magid</footer></blockquote><blockquote><div class="stars" role="img" aria-label="5 stars">★★★★★</div><p>Jon at Klos Electric was awesome to work with. He was upfront, reliable, and took pride in his work. It's clear he's focused on building a trustworthy company, and it shows in the quality of service. Would absolutely recommend.</p><footer>Ahmed Atroon</footer></blockquote></div></details></div></section>
+<section class="sec" id="about"><div class="in ab"><img src="/img/jon.jpg" width="1100" height="733" alt="Jon Klos, owner of Klos Electric, in a company shirt with arms crossed" loading=lazy>
+<div><h2>Meet Jon</h2><p>I'm the owner and lead electrician. Klos Electric is a fully licensed C-10 electrical contractor based in Encinitas.</p><p>I work all over North County and in San Diego: Encinitas, Cardiff-by-the-Sea, Leucadia, Olivenhain, Solana Beach, Del Mar, Rancho Santa Fe, Carlsbad, Oceanside, Vista, San Marcos, Escondido and San Diego.</p></div></div></section>
+<section class="sec fog" id="contact"><div class="in ct"><div><h2>Get a free quote</h2><a class="big" href="tel:6197524567">(619) 752-4567</a><p>Call or text Monday to Friday, 7 AM to 5 PM. For panel or charger work, text me a photo of your electrical panel with the door open and I can answer faster.</p><div class="btns"><a class="btn y" href="sms:+16197524567">Text Jon</a></div></div>
+<form action="https://formspree.io/f/xlgkzkqj" method="POST">
+<label>Name<input type="text" name="name" autocomplete="name" required></label>
+<label>Phone<input type="tel" name="phone" autocomplete="tel"></label>
+<label class="w">Email<input type="email" name="email" autocomplete="email" required></label>
+<label class="w">What do you need done?<textarea name="message" rows="5" required></textarea></label>
+<div class="w"><button class="btn y" type="submit">Send message</button></div>
+</form></div></section>
+</main>
+<footer class="ft"><div class="in"><div><p><b>Klos Electric</b>, Encinitas, CA</p><p>C-10 License #1148653</p><p>Monday to Friday, 7 AM to 5 PM</p><p>© 2026 Klos Electric</p></div><nav aria-label="Footer"><a href="/panel-upgrades">Panel upgrades</a><a href="/ev-charger-installation">EV charger installation</a><a href="/lighting">Lighting</a><a href="/work">Our work</a><a href="/#contact">Contact</a><a href="https://www.instagram.com/kloselectric/" rel="noopener">Instagram</a><a href="/privacy">Privacy</a></nav></div></footer>
+<div class="call"><a class="btn y" href="tel:6197524567">Call</a><a class="btn o" href="sms:+16197524567">Text</a></div>
+<dialog id="viewer" aria-label="Photo viewer"><button class="x" type="button">Close</button><figure><img alt=""></figure><div class="bar"><button class="prev" type="button" aria-label="Previous photo">‹</button><p></p><button class="next" type="button" aria-label="Next photo">›</button></div></dialog>
+<script src="/site.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,86 @@
+/* Klos Electric. Black, white and the yellow from the logo; steel grey from panels and conduit. */
+@font-face{font-family:"Antonio";font-weight:700;font-display:swap;src:url(/fonts/antonio-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:400;font-display:swap;src:url(/fonts/instrument-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:500;font-display:swap;src:url(/fonts/instrument-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-weight:600;font-display:swap;src:url(/fonts/instrument-sans-latin-600-normal.woff2) format("woff2")}
+:root{--black:#0c0c0c;--ink:#161616;--steel:#59636a;--line:#d9dcdd;--fog:#f1f2f1;--white:#fff;--yellow:#f6d84b;--disp:"Antonio","Arial Narrow",Impact,sans-serif;--body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:88px;-webkit-text-size-adjust:100%}
+body{margin:0;font:17px/1.6 var(--body);color:var(--ink);background:var(--white);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}a{color:inherit}
+h1,h2,h3{font-family:var(--disp);font-weight:700;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,64px)}h2{font-size:clamp(31px,3.6vw,46px)}h3{font-size:25px}
+p{margin:0 0 16px;max-width:66ch}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;box-shadow:0 0 0 3px var(--black)}
+.in{max-width:1240px;margin:0 auto;padding-inline:max(20px,4vw)}
+.sec{padding-block:clamp(56px,7vw,100px)}.fog{background:var(--fog)}.dark{background:var(--black);color:var(--white)}
+.top{display:flex;justify-content:space-between;align-items:end;gap:16px 32px;flex-wrap:wrap;margin-bottom:32px}
+.more{font-weight:600;text-underline-offset:5px;text-decoration-thickness:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--yellow);color:#000;padding:12px}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border-radius:6px;border:2px solid transparent;font:600 17px/1.2 var(--body);text-decoration:none;white-space:nowrap;cursor:pointer;transition:background .15s,color .15s}
+.y{background:var(--yellow);color:#000}.y:hover{background:#ffe770}
+.o{border-color:currentColor}.o:hover{background:var(--white);color:#000;border-color:var(--white)}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+/* header */
+.hd{position:sticky;top:0;z-index:20;background:var(--black);color:var(--white)}
+.hd .in{display:flex;align-items:center;gap:28px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font:700 24px/1 var(--disp);white-space:nowrap;margin-right:auto}
+.brand img{height:50px;width:auto}
+.hd nav{display:flex;gap:26px}.hd nav a{text-decoration:none;font-weight:500;padding:10px 0;border-bottom:2px solid transparent}.hd nav a:hover,.hd nav a[aria-current]{border-color:var(--yellow)}
+.hd .btn{min-height:46px;padding:0 18px}
+/* hero */
+.hero{background:var(--black);color:var(--white)}
+.hero .in{display:grid;grid-template-columns:minmax(0,.86fr) minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:center;padding-block:clamp(28px,4vw,56px) clamp(40px,5vw,72px)}
+.hero p{font-size:20px;line-height:1.5;margin:20px 0 28px;color:#e4e4e4}
+.facts{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:6px;color:#cfcfcf;font-size:16px}.facts b{color:var(--white)}
+.spot{position:relative;aspect-ratio:819/780}.spot>img{width:100%;height:100%;object-fit:cover;border-radius:8px}
+.pin{position:absolute;display:flex;flex-direction:column;align-items:center;text-decoration:none;color:#000;font-weight:600;font-size:16px;line-height:1.2}
+.pin span{background:var(--yellow);padding:11px 14px;border-radius:6px;white-space:nowrap;transition:background .15s}.pin:hover span{background:#fff}
+.pin::after{content:"";width:3px;height:26px;background:var(--yellow)}
+.p1{left:2.5%;top:13%;align-items:flex-start}.p1::after{margin-left:54%}.p2{left:77%;top:15.5%;transform:translateX(-50%)}
+/* services */
+.two{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.card{position:relative;display:flex;flex-direction:column;text-decoration:none;background:var(--black);color:var(--white);border-radius:8px;overflow:hidden}
+.card img{width:100%;aspect-ratio:1/1.05;object-fit:cover;transition:transform .4s}.card:hover img{transform:scale(1.03)}
+.card div{position:relative;background:var(--black);padding:22px 22px 24px;flex:1;display:flex;flex-direction:column}
+.card p{margin:8px 0 16px;color:#d6d6d6}.card b{margin-top:auto;text-decoration:underline;text-decoration-color:var(--yellow);text-decoration-thickness:3px;text-underline-offset:6px;font-weight:600}
+.also{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:40px;border-top:2px solid var(--ink);padding-top:26px}.also p{margin:6px 0 0;color:var(--steel)}
+/* photos */
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ph{padding:0;border:0;background:none;cursor:zoom-in;text-align:left;font:500 15px/1.4 var(--body);color:inherit;display:block;align-self:start}
+.ph img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px}.ph span{display:block;padding:9px 2px 12px}
+.ph[hidden]{display:none}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px}.chips button{min-height:46px;padding:0 18px;border:2px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font:600 16px var(--body);cursor:pointer}.chips [aria-pressed=true]{background:var(--ink);color:#fff}
+dialog{border:0;padding:0;background:#0c0c0c;color:#fff;max-width:none;max-height:none;width:100%;height:100%}dialog[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}dialog::backdrop{background:#000}
+dialog figure{margin:0;display:grid;place-items:center;padding:64px 12px 8px}dialog figure img{max-width:100%;max-height:calc(100dvh - 160px);object-fit:contain}
+dialog .bar{display:flex;align-items:center;justify-content:center;gap:16px;padding:10px 16px 22px}dialog .bar p{margin:0;min-width:min(52vw,340px);text-align:center}
+dialog button{min-width:50px;min-height:50px;border-radius:6px;border:2px solid #777;background:#0c0c0c;color:#fff;font:600 17px var(--body);cursor:pointer}dialog .x{position:absolute;right:14px;top:12px;padding:0 16px}
+/* reviews */
+.rv{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+blockquote{margin:0;background:#fff;border-radius:8px;padding:26px;display:flex;flex-direction:column}blockquote p{margin:0 0 16px}blockquote footer{margin-top:auto;font-weight:600}
+.stars{color:#8a6a00;letter-spacing:2px;margin-bottom:8px}
+details.all{margin-top:26px}details.all summary{cursor:pointer;display:inline-flex;list-style:none}details.all summary::-webkit-details-marker{display:none}details.all .cols{columns:3;column-gap:22px;margin-top:24px}details.all blockquote{break-inside:avoid;margin-bottom:22px}
+/* about */
+.ab{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}.ab img{border-radius:8px;width:100%}.ab h2{margin-bottom:18px}
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1fr);gap:clamp(32px,5vw,80px)}
+.big{font:700 clamp(38px,5vw,58px)/1.1 var(--disp);text-decoration:none;display:inline-block;margin:14px 0 18px;white-space:nowrap}
+form{display:grid;grid-template-columns:1fr 1fr;gap:18px}label{font-weight:600;font-size:16px;display:grid;gap:6px}.w{grid-column:1/-1}
+input,textarea{font:17px var(--body);padding:13px 14px;border:2px solid #8b9398;border-radius:6px;width:100%;background:#fff;color:var(--ink)}input:focus,textarea:focus{border-color:#000;outline:3px solid var(--yellow);outline-offset:0}
+/* service pages */
+.ph1{padding-block:clamp(40px,5vw,76px)}.ph1 p{font-size:20px;line-height:1.5;margin:18px 0 26px;color:#e4e4e4}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px)}.split h2{margin-bottom:22px}
+/* the steps hang on a run of conduit */
+.run{list-style:none;margin:0;padding:0;counter-reset:s}.run li{position:relative;padding:0 0 30px 46px}.run li::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:10px;background:linear-gradient(90deg,#7e888d,#e6eaeb 40%,#8d979c)}
+.run li::after{content:"";position:absolute;left:3px;top:9px;width:24px;height:12px;border-radius:3px;background:var(--ink)}.run li:last-child{padding-bottom:8px}.run b{display:block;font:700 23px/1.3 var(--disp)}
+.tick{margin:0;padding-left:22px}.tick li{margin-bottom:10px}.qa h3{font:600 19px/1.35 var(--body);margin:26px 0 6px}.qa h3:first-of-type{margin-top:0}
+.one p{max-width:820px!important;font-size:clamp(20px,2.3vw,27px);line-height:1.45}
+.plain{max-width:760px}.plain h2{font-size:28px;margin:34px 0 10px}
+/* footer */
+.ft{background:var(--black);color:#d2d2d2;padding-block:44px 48px;font-size:16px}.ft .in{display:flex;flex-wrap:wrap;gap:24px 64px;justify-content:space-between}.ft p{margin:0 0 6px}.ft nav{display:flex;flex-wrap:wrap;gap:4px 24px;max-width:460px}.ft nav a{padding:8px 0}
+.call{display:none}
+@media(max-width:980px){.hd .in{flex-wrap:wrap;gap:0 16px;padding-block:8px 4px}.hd nav{order:9;width:100%;justify-content:space-between;gap:10px;font-size:clamp(14px,3.9vw,17px)}.hd nav a{padding:9px 0;white-space:nowrap}html{scroll-padding-top:128px}.hero .in,.ab,.ct,.split{grid-template-columns:minmax(0,1fr)}.two,.rv{grid-template-columns:repeat(2,minmax(0,1fr))}.two .card:last-child{grid-column:1/-1}.two .card:last-child img{aspect-ratio:2/1}.grid{grid-template-columns:repeat(3,minmax(0,1fr))}details.all .cols{columns:2}}
+@media(max-width:640px){body{padding-bottom:76px}.hd .in{min-height:0}.hd .btn{display:none}.brand img{height:42px}.hero p,.ph1 p{font-size:18px}.two,.rv,.also{grid-template-columns:minmax(0,1fr)}.two .card img,.two .card:last-child img{aspect-ratio:4/3}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}details.all .cols{columns:1}form{grid-template-columns:minmax(0,1fr)}.pin{font-size:14px}.pin span{padding:9px 10px}.pin::after{height:18px}.p1{top:15%}.p2{top:17%}
+.call{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:fixed;inset:auto 0 0;z-index:30;background:var(--black);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}.call .btn{color:#fff}.call .y{color:#000}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

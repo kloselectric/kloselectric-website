@@ -6,7 +6,8 @@
 ## What we do
 - Electrical panel upgrades: 200-amp upgrades and subpanels
 - EV charger installation: Level 2, homes and businesses
-- Residential electrical: lighting, outlets, rewiring, smart home setups
+- Lighting: recessed, pendant, art and outdoor lighting, fans and dimmers
+- Residential electrical: outlets, rewiring, smart home setups
 - Commercial electrical: office, retail and industrial
 - Generators, troubleshooting and repairs
 
@@ -28,3 +29,5 @@ Quotes are free.
 - Home: https://www.kloselectric.com/
 - Panel upgrades: https://www.kloselectric.com/panel-upgrades
 - EV charger installation: https://www.kloselectric.com/ev-charger-installation
+- Lighting: https://www.kloselectric.com/lighting
+- Photos of our work: https://www.kloselectric.com/work
